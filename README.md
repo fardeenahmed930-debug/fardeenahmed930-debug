@@ -4,8 +4,8 @@ I build developer tools for localization QA, annotation workflows, and multiling
 
 ## Featured projects
 
-- [Annotation Guideline Diff](https://github.com/fardeenahmed930-debug/annotation-guideline-diff#run-the-demo) generates auditable review queues from labeling-rule changes. [v0.1.0 release](https://github.com/fardeenahmed930-debug/annotation-guideline-diff/releases/tag/v0.1.0).
-- [Locale Placeholder Trace](https://github.com/fardeenahmed930-debug/locale-placeholder-trace) checks translated JSON for missing, renamed, and duplicated placeholders.
+- [Annotation Guideline Diff](https://github.com/fardeenahmed930-debug/annotation-guideline-diff#run-the-demo) generates auditable review queues from labeling-rule changes. [v0.1.0 release](https://github.com/fardeenahmed930-debug/annotation-guideline-diff/releases/tag/v0.1.0) · [90-second walkthrough](https://github.com/fardeenahmed930-debug/annotation-guideline-diff/blob/main/annotation-guideline-demo.mp4).
+- [Locale Placeholder Trace](https://github.com/fardeenahmed930-debug/locale-placeholder-trace) checks translated JSON for missing, renamed, and duplicated placeholders. [CI regression demo PR](https://github.com/fardeenahmed930-debug/locale-placeholder-trace/pull/1).
 
 ## Planned projects
 
