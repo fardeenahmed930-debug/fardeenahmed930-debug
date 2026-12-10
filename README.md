@@ -1,16 +1,14 @@
-## Hi there 👋
+# Fardeen
 
-<!--
-**fardeenahmed930-debug/fardeenahmed930-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build developer tools for localization QA, annotation workflows, and multilingual data integrity.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Annotation Guideline Diff](https://github.com/fardeenahmed930-debug/annotation-guideline-diff#run-the-demo) is a runnable Python CLI that turns labeling-rule changes into an auditable review queue. The demo shows which records need review, why they were flagged, and how retries avoid duplicate tasks.
+
+## Planned projects
+
+- [docx-bidi-diff](https://github.com/fardeenahmed930-debug/docx-bidi-diff) — Catch right-to-left formatting regressions between Word document versions, even when the text stays identical.
+- [srt-speaker-drift](https://github.com/fardeenahmed930-debug/srt-speaker-drift) — Find subtitle cues that disagree with speaker timelines and report timing drift per cue.
+- [locale-placeholder-trace](https://github.com/fardeenahmed930-debug/locale-placeholder-trace) — Trace missing, renamed, and duplicated placeholders to the exact locale and translation key.
+- [csv-roundtrip-hindi](https://github.com/fardeenahmed930-debug/csv-roundtrip-hindi) — Pinpoint Hindi text corruption, dropped leading zeros, and date changes after spreadsheet CSV exports.
